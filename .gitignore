@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx
+~$*.docx
+
+# Media & Large Binaries (视频/音频只留本地，不入文本仓库)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.7z
+
+# Python & Temp
+__pycache__/
+*.pyc
+.venv/
+tmp/
