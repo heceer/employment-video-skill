@@ -4,6 +4,18 @@
 
 ---
 
+## [v1.2.5] - 2026-12-17
+
+### 工具链升级：剪映专业版自动化桥接与 MCP 服务（实测 `11.9.2` 验收）
+- 基于 `pyJianYingDraft 0.3.1` 搭建 `tools/jianying_bridge.py`（同时提供 CLI / Python API / Stdio MCP Server 三种接入形态，并在本机 `~/.gemini/config/mcp_config.json` 注册 `jianying-bridge`）。
+- 为后台渲染脚本新增 `--clean-no-sub` 无字幕底片输出模式，避免剪映原生字幕轨与画面烤死字幕重叠；实测 `EP07_老兔机械_3比4工作台_平缓S1多轨`（含独立 `main_video` + `voice` + `bgm` + `caption` 四轨与 `draft_cover.jpg`）已在本机 `JianyingPro 11.9.2.14929` 自动扫描入库成功（`81.9 MB` 素材校验通过）。
+
+### 本版新增/更新
+- `tools/jianying_bridge.py`：剪映多轨草稿生成与 MCP 桥接服务。
+- `skills/employment-video-skill/SKILL.md`：第 2 节新增剪映多轨草稿同步规范。
+
+---
+
 ## [v1.2.4] - 2026-12-16
 
 ### 高校家长向垂类开场、中段峰值筛客与结尾关注定位定型（长理家长向 1/2 期实践固化）
@@ -14,18 +26,6 @@
 ### 本版升级内容
 - 新增 `prompts/06_parent_school_major_guide.md`：高校家长向完整编导 Prompt。
 - 更新 `skills/employment-video-skill/SKILL.md` 及 `references/01_anti-throttle-and-conversion.md`、`references/02_opening-and-retention.md`、`README.md`。
-
----
-
-## [v1.2.4] - 2026-12-17
-
-### 工具链升级：剪映专业版自动化桥接与 MCP 服务（实测 `11.9.2` 验收）
-- 基于 `pyJianYingDraft 0.3.1` 搭建 `tools/jianying_bridge.py`（同时提供 CLI / Python API / Stdio MCP Server 三种接入形态，并在本机 `~/.gemini/config/mcp_config.json` 注册 `jianying-bridge`）。
-- 为后台渲染脚本新增 `--clean-no-sub` 无字幕底片输出模式，避免剪映原生字幕轨与画面烤死字幕重叠；实测 `EP07_老兔机械_3比4工作台_平缓S1多轨`（含独立 `main_video` + `voice` + `bgm` + `caption` 四轨与 `draft_cover.jpg`）已在本机 `JianyingPro 11.9.2.14929` 自动扫描入库成功（`81.9 MB` 素材校验通过）。
-
-### 本版新增/更新
-- `tools/jianying_bridge.py`：剪映多轨草稿生成与 MCP 桥接服务。
-- `skills/employment-video-skill/SKILL.md`：第 2 节新增剪映多轨草稿同步规范。
 
 ---
 
