@@ -17,6 +17,18 @@
 
 ---
 
+## [v1.2.4] - 2026-12-17
+
+### 工具链升级：剪映专业版自动化桥接与 MCP 服务（实测 `11.9.2` 验收）
+- 基于 `pyJianYingDraft 0.3.1` 搭建 `tools/jianying_bridge.py`（同时提供 CLI / Python API / Stdio MCP Server 三种接入形态，并在本机 `~/.gemini/config/mcp_config.json` 注册 `jianying-bridge`）。
+- 为后台渲染脚本新增 `--clean-no-sub` 无字幕底片输出模式，避免剪映原生字幕轨与画面烤死字幕重叠；实测 `EP07_老兔机械_3比4工作台_平缓S1多轨`（含独立 `main_video` + `voice` + `bgm` + `caption` 四轨与 `draft_cover.jpg`）已在本机 `JianyingPro 11.9.2.14929` 自动扫描入库成功（`81.9 MB` 素材校验通过）。
+
+### 本版新增/更新
+- `tools/jianying_bridge.py`：剪映多轨草稿生成与 MCP 桥接服务。
+- `skills/employment-video-skill/SKILL.md`：第 2 节新增剪映多轨草稿同步规范。
+
+---
+
 ## [v1.2.3] - 2026-12-15
 
 ### 终版画幅与默认平缓 S1 音色定型（EP07 v3.0 验收）
