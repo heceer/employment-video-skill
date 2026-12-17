@@ -22,8 +22,10 @@ employment-video-skill/
 │   └── 06_parent_school_major_guide.md # 高校家长向专业/校招规划定稿模板（v1.2.4新增）
 ├── playbooks/                          # 来自真实运营数据的反哺沉淀库
 │   ├── comment_pain_quotes.md          # 评论区高赞原话 & 高频查校痛点词库
-│   ├── benchmark_formulas.md           # 对标账号爆款规律库（34条/24账号全量拆解）
-│   └── lead_scripts_and_sales_feedback.md  # 已出线索话术 & 销售反馈库
+│   ├── benchmark_formulas.md           # 对标账号爆款规律库（34条/25账号全量拆解+自身实测对照）
+│   └── lead_scripts_and_sales_feedback.md  # 已出线索话术 & 销售反馈库（含私信实测回溯SOP）
+├── tools/
+│   └── jianying_bridge.py              # 剪映多轨草稿自动生成与 MCP 桥接服务（v1.2.5）
 └── CHANGELOG.md                        # 周度版本迭代记录（含数据依据与下周实验计划）
 ```
 
