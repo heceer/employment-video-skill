@@ -4,6 +4,18 @@
 
 ---
 
+## [v1.2.7] - 2026-12-17（垂类边界拆分：剥离高校家长向内容至独立仓库）
+
+### 调整说明
+- 明确仓库定位边界：本仓库专注于**机械 / 控制 / 工科学生校招向（老兔学长）**短视频生产与周度复盘；**高校家长向垂类**（含长沙理工家长向实操与徐老师 17 条家长规划拆解）整体剥离至独立仓库 `parent-employment-video-skill`，避免两类受众（学生 vs 家长）与画幅体系（3:4 机械工作台 vs 9:16 真人+正式简报）互相污染。
+- 完整保留 `v1.2.5`（剪映多轨桥接与 MCP）与 `v1.2.6`（第 1 次周四全量数据复盘及 EP05–EP08 实测规则）。
+
+### 本版变更
+- 删除 `prompts/06_parent_school_major_guide.md`（迁移至独立仓库 `parent-employment-video-skill`）。
+- 清理 `skills/employment-video-skill/SKILL.md`、`references/01_anti-throttle-and-conversion.md`、`references/02_opening-and-retention.md`、`README.md` 中的高校家长向专场段落，恢复纯工科/机械校招 6 大开头范式口径。
+
+---
+
 ## [v1.2.6] - 2026-12-17（第 1 次周四全量数据复盘更新）
 
 ### 实测数据依据（2026-12-17 15:00 创作者中心全量抓取）
